@@ -1,5 +1,3 @@
-# Requisitos
-
 ## Requisitos Funcionais
 
 ![image](https://github.com/user-attachments/assets/6beb13b9-c8db-44b5-9ea4-ce73a9a35e94)
